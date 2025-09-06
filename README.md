@@ -1,2 +1,4 @@
 # ai-ml-learning-and-project
-this is my first git repository
+This is my first git repository
+<br>
+author:- Pritam rajput
